@@ -27,7 +27,7 @@ COPY . .
 RUN node .yarn/releases/yarn-3.4.1.cjs install && \
     node .yarn/releases/yarn-3.4.1.cjs build
 
-FROM registry.access.redhat.com/ubi9/ubi-minimal@sha256:57c8151c51445a07e503dab9dc9211dc3cdeac9d45ed81a10954b7d770659b3b
+FROM registry.access.redhat.com/ubi9/ubi-minimal@sha256:969c614c9128a36df6652a1b2a4e8cd20f3bb8ee0e95b4a2942389d374e82d74
 
 USER 0
 
